@@ -1,40 +1,48 @@
 <p align="center">
-  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/tag/v0.8"><img src="docs/screenshots/title.png" width="512" alt="힘내라 고에몽 반짝반짝 여행 한글판 타이틀 화면"></a>
+  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/tag/v0.82"><img src="docs/screenshots/title.png" width="512" alt="힘내라 고에몽 반짝반짝 여행 한글판 타이틀 화면"></a>
 </p>
 
 <h1 align="center">힘내라 고에몽 반짝반짝 여행</h1>
-<p align="center"><strong>~내가 댄서가 된 이유~</strong><br>슈퍼 패미컴 일본판 Rev 2 · 비공식 한글패치 <strong>v0.8</strong></p>
+<p align="center"><strong>~내가 댄서가 된 이유~</strong><br>슈퍼 패미컴 일본판 Rev 2 · 비공식 한글패치 <strong>v0.82</strong></p>
 
 <p align="center">
-  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.8/Goemon4-KR-v0.8.zip"><strong>오프라인 패처 ZIP 받기</strong></a>　·
-  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.8/Goemon4-KR-v0.8.ips">IPS만 받기</a>　·
-  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/tag/v0.8">릴리스 정보</a>　·
+  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.82/Goemon4-KR-v0.82.zip"><strong>오프라인 패처 ZIP 받기</strong></a>　·
+  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.82/Goemon4-KR-v0.82.ips">IPS만 받기</a>　·
+  <a href="https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/tag/v0.82">릴리스 정보</a>　·
   <a href="#패치-전후-해시">해시 확인</a>
 </p>
 <p align="center">한글화　<strong>기타 깎는 노인</strong></p>
 
 고에몽 일행이 모인 잔치에 임팩트가 작별 인사를 하러 찾아옵니다. 임팩트의 고향을 구하러 떠나는 네 사람의 여정을 한국어로 즐겨 보세요.
 
+## v0.82 변경 사항
+
+- **컨티뉴**　원작의 금색 입체 글씨와 흐르는 배경에 맞춰 ‘게임 오버’를 그렸습니다. 선택지와 재도전 대사를 한글로 바꾸고, 종료할 때 나오는 ‘!!’ 연출을 살렸습니다.
+- **특수능력**　일시정지 화면에서 네 캐릭터의 기술 이름이 깨지던 문제를 고쳤습니다.
+- **여행소**　목적지에서 ‘취소’로 이동할 때 앞서 선택한 지명의 뒷글자가 남지 않도록 고쳤습니다.
+
+이전 한글판을 사용하셨다면 **일본판 Rev 2 원본에 v0.82를 새로 적용**하세요.
+
 ## 패치 적용 방법
 
 직접 준비한 **슈퍼 패미컴 일본판 Rev 2**가 필요합니다. 배포 파일에는 게임 ROM이 들어 있지 않습니다.
 
-1. [오프라인 패처 ZIP](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.8/Goemon4-KR-v0.8.zip)을 내려받아 압축을 풉니다.
-2. `Goemon4-KR-v0.8.html`을 Chrome 또는 Edge에서 열고 **원본 ROM 선택**을 누릅니다.
+1. [오프라인 패처 ZIP](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.82/Goemon4-KR-v0.82.zip)을 내려받아 압축을 풉니다.
+2. `Goemon4-KR-v0.82.html`을 Chrome 또는 Edge에서 열고 **원본 ROM 선택**을 누릅니다.
 3. 512바이트 복사기 헤더가 없는 **3,145,728바이트** 원본을 선택합니다. 패처가 원본과 패치, 적용 결과의 SHA-256을 차례로 확인합니다.
-4. **한글판 저장**을 누르고 새로 저장한 `Goemon4-KR-v0.8.sfc`를 에뮬레이터에서 실행합니다.
+4. **한글판 저장**을 누르고 새로 저장한 `Goemon4-KR-v0.82.sfc`를 에뮬레이터에서 실행합니다.
 
-패처는 인터넷 없이 브라우저 안에서 작동합니다. 원본은 그대로 유지됩니다. 기존 IPS 패처를 쓰려면 [IPS 파일](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.8/Goemon4-KR-v0.8.ips)만 받아 원본의 복사본에 한 번 적용하세요. 두 방법 중 하나만 사용하면 됩니다.
+패처는 인터넷 없이 브라우저 안에서 작동합니다. 원본은 그대로 유지됩니다. 기존 IPS 패처를 쓰려면 [IPS 파일](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.82/Goemon4-KR-v0.82.ips)만 받아 원본의 복사본에 한 번 적용하세요. 두 방법 중 하나만 사용하면 됩니다.
 
 ## 패치 전후 해시
 
 대상 파일은 `Ganbare Goemon Kirakira Douchuu - Boku ga Dancer ni Natta Wake (Japan) (Rev 2).sfc`입니다. 파일 이름이 달라도 원본 SHA-256이 같으면 사용할 수 있습니다.
 
-| 항목 | 일본판 Rev 2 원본 | 한글판 v0.8 |
+| 항목 | 일본판 Rev 2 원본 | 한글판 v0.82 |
 | --- | --- | --- |
 | 크기 | 3,145,728바이트 | 4,194,304바이트 |
-| CRC32 | `C20720C2` | `CDF51092` |
-| MD5 | `19da7f2058c6a96e3471ca8a65234095` | `0bf726f310abb0cc74662551dee7dffb` |
+| CRC32 | `C20720C2` | `DD59F89E` |
+| MD5 | `19da7f2058c6a96e3471ca8a65234095` | `9c8e2e65a871dcd5c5a6b2d624948584` |
 
 **일본판 Rev 2 원본**
 
@@ -43,21 +51,37 @@ SHA-1    a12c8c8d9056d3096bbb82a0b9e6492ec453da0a
 SHA-256  cd705029215592641c2fc0ca0ed55e4fe0fbb44c4ff86a4b7f35c4629c8712c5
 ```
 
-**한글판 v0.8**
+**한글판 v0.82**
 
 ```text
-SHA-1    13c15b27ad632743c18dbd15ae0c9f27e7a59c29
-SHA-256  7c2d72baaa48ca7caa26222515f19172e94df323812443ff42ac3a5f0aa61406
+SHA-1    3fdf20ee6c241fdb52efe07a5b395e24a81e6fd0
+SHA-256  3888f543dc17d1844c302cc394c828d7738c5206dae1391701051ba7cb3f4da7
 ```
 
-**배포 파일 SHA-256**　[SHA256SUMS.txt 받기](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.8/SHA256SUMS.txt)
+**배포 파일 SHA-256**　[SHA256SUMS.txt 받기](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr/releases/download/v0.82/SHA256SUMS.txt)
 
 ```text
-d1511de797901805129d0742ad62e41de0a442cb34ed0b2788c8d889c1502e7d  Goemon4-KR-v0.8.zip
-c527153eeb957fb250a6be93fd937616d4ff8ace4db5648820321f9ffea0526b  Goemon4-KR-v0.8.ips
+47380d2c2ee462af2048813757f434cea95983ef523d5bfcfdd1990fbf706938  Goemon4-KR-v0.82.zip
+75b44ae17359cd747f1815edfbd03a4d20a8df32d9b9ee3a09cb820c7182b4dc  Goemon4-KR-v0.82.ips
 ```
 
 ## 게임 화면
+
+### 컨티뉴와 특수능력, 여행소
+
+컨티뉴 화면에서는 위아래로 화살표를 옮기고 START로 결정합니다. ‘아직이야!’를 고르면 지도로 돌아가고, ‘잘 있어!’를 고르면 게임을 종료합니다.
+
+| 게임 오버와 선택지 | 재도전 대사 |
+| :---: | :---: |
+| <img src="docs/screenshots/continue.png" width="352" alt="게임 오버와 선택지"> | <img src="docs/screenshots/continue-retry.png" width="352" alt="재도전 대사"> |
+
+| 고에몽과 에비스마루의 특수능력 | 사스케와 야에의 특수능력 |
+| :---: | :---: |
+| <img src="docs/screenshots/abilities-12.png" width="352" alt="고에몽과 에비스마루의 특수능력"> | <img src="docs/screenshots/abilities-34.png" width="352" alt="사스케와 야에의 특수능력"> |
+
+| 여행소에서 목적지 선택 | 취소로 이동한 모습 |
+| :---: | :---: |
+| <img src="docs/screenshots/travel-oasis.png" width="352" alt="여행소에서 목적지 선택"> | <img src="docs/screenshots/travel-cancel.png" width="352" alt="취소로 이동한 모습"> |
 
 ### 잔치에 찾아온 임팩트
 
@@ -129,7 +153,9 @@ c527153eeb957fb250a6be93fd937616d4ff8ace4db5648820321f9ffea0526b  Goemon4-KR-v0.
 
 ## 검수 범위와 제보
 
-v0.8에서는 대사·선택지·장면 904개와 메뉴·간판·조작법 등 372개, 총 **1,276개 문구**를 검토했습니다. Snes9x에서 49개 입력 경로를 재생해 화면 494장을 확인했습니다.
+v0.82에서는 Snes9x에서 컨티뉴의 두 선택지와 네 캐릭터의 특수능력을 확인했습니다. 여행소의 두 가지 대화창 배치에서는 목적지 여섯 곳과 취소를 전환하며 글자가 겹치지 않는지 확인했습니다.
+
+앞선 배포에서는 대사·선택지·장면 904개와 메뉴·간판·조작법 등 372개, 총 **1,276개 문구**를 검토했습니다. Snes9x에서 49개 입력 경로를 재생해 화면 494장을 확인했습니다.
 
 처음부터 엔딩까지 이어서 진행하는 검수는 남아 있습니다. 여관 달력과 작은 점괘, 쿠바사성 상단 간판은 원문 판독이 끝나지 않아 일본어가 남아 있을 수 있습니다.
 
